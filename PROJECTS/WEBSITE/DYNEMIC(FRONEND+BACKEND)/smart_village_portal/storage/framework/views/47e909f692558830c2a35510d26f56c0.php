@@ -1,0 +1,1 @@
+<h1>User Dashboard</h1><?php /**PATH /Users/mac/Desktop/smart_village_portal_full/smart_village_portal/resources/views/user/dashboard.blade.php ENDPATH**/ ?>

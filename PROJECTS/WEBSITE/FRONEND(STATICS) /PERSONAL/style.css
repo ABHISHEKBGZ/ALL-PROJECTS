@@ -1,0 +1,195 @@
+*{
+    padding:0;
+    margin:0;
+    list-style: none;
+}
+body{
+    display: flex;
+    text-decoration:none;
+}
+a{
+    text-decoration: none;
+}
+.sidebar{
+    background-color: rgb(110, 108, 108);
+    width:27vh;
+    height:100vh;
+}
+.sidebar nav ul{
+    font-size: 21px;
+    padding-left:5px;
+}
+.sidebar nav ul li{
+    padding: 20px;
+}
+.sidebar nav ul a{
+    color:black;
+}
+
+
+.profile{
+    width:100%;
+    display:flex;
+    margin:0px 50px 90px;
+}
+.profile p{
+    font-family:arial;
+    margin:210px 0px 0px;
+}
+.profile p .hi{
+    font-weight: 100;
+    font-size:30px;
+    padding-right: 10px;
+}
+.profile p .i{
+    font-weight: 100;
+    font-size:30px;
+    padding-right: 10px;
+}
+.profile p .am{
+    font-weight: 100;
+    font-size:30px;
+    padding-right: 10px;
+}
+.profile p .name{
+    font-weight: bold;
+    font-size:33px;
+}
+.profile p .skill{
+    font-weight: 100;
+    font-size:25px;
+}
+.profile p b{
+    font-weight: 100;
+    font-size: 14px;
+}
+.profile p button{
+    color:#fff;
+    margin:5px;
+    background-color: blue;
+    padding:7px 20px 9px;
+    border:1px solid black;
+    border-radius:28px;
+    border: 2px solid transparent;
+}
+.profile p button:hover{
+    color: black;
+    background-color: transparent;
+   border: 2px solid black;
+}
+.profile .mypic{
+    margin-top: 150px;
+    margin-left:20px;
+}
+
+
+.contactme{
+    margin:90px 20px 0px;
+    width: 100%;
+    font-family:monospace;
+}
+.contactme h1{
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-size: 39px;
+     font-family:  'fire sans';
+}
+.contactme form .form-control{
+    padding-left: 5px;
+    width:440px;
+    height:20px;
+    border:3px solid rgb(100, 98, 98);
+    border-radius: 9px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+.contactme form  .btn{
+    margin-top: 10px;
+    background-color: rgb(88, 88, 242);
+    color:#fff;
+    border-radius: 30px;
+   padding:10px 30px 10px 30px;
+   border: 2px solid transparent;
+}
+.contactme form  .btn:hover{
+    color: black;
+    background-color: transparent;
+   border: 2px solid black;
+}
+
+.blog{
+    margin: 45px;
+}
+.blog h1{
+    font-size:28px;
+}
+.blog .blogitem h2{
+    margin-top: 25px;
+    font-size:20px;
+}
+.blog .blogitem  p{
+    font-size:14px;
+}
+.blog .blogitem button{
+    color: #fff;
+    margin-top: 10px;
+    border-radius:30px;
+    padding:5px 10px 5px 10px;
+    background-color:rgb(88, 88, 242); 
+    border: 2px solid transparent;
+}
+.blog .blogitem button:hover{
+    color: black;
+    background-color: transparent;
+   border: 2px solid black;
+}
+
+
+.aboutme{
+    MARGIN:15px;
+}
+.aboutme .text h1{
+    font-size: 27px;
+}
+.aboutme .text p{
+    font-size:13px;
+    padding: 10px 0;
+}
+.aboutme .skill h2{
+    font-size: 24px;
+}
+.aboutme .skill ul{
+    padding:20px 0;
+}
+.aboutme .skill ul li{
+    display: flex;
+    font-size: 12px;
+}
+.aboutme .skill ul li hr{
+    margin:5px 10px;
+    display: flex;
+    height:3px;
+    border-radius:10px;
+     width:70px;
+     border:2px solid rgb(76, 75, 75);
+}
+.aboutme .skill ul li .HTML{
+          width:70px;
+          background-color:rgb(210, 210, 0);
+}
+.aboutme .skill ul li .CSS{
+    width:170px;
+    background-color:rgb(255, 1, 1);
+}
+.aboutme .skill ul li .JAVASCRIPT{
+    width:140px;
+    background-color:rgb(255, 1, 1);
+}
+.aboutme .skill ul li .PHP{
+    width:30px;
+    background-color:rgb(210, 210, 1);
+}
+.aboutme .skill ul li .PYTHON{
+    width:100px;
+    background-color:rgb(255, 1, 1);
+}

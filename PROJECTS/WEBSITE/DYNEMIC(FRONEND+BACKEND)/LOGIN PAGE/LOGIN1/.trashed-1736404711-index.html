@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup & Login</title>
+
+</head>
+<body>
+    <div class="container" id="auth-container">
+        <!-- Sign-in Form -->
+        <div id="signin" style="display: block;">
+            <h2>Sign In</h2>
+            <label class="hioi" ><i>Enter Your<b> Detail:</label>
+            <input type="email" id="signin-name" name="name" placeholder="Enter Your UserName" required>
+            <div class="password-container">
+                <input type="password" id="signin-password" placeholder="Enter Password" required>
+                <button type="button" class="toggle-password" onclick="togglePassword('signin-password')">Show</button>
+            </div>
+            <button onclick="signIn()">Sign In</button>
+            <div class="link" onclick="showPage('signup')">Don't have an account?</div>
+            
+            <div class="link" onclick="showPage('forgot-password')">Forgot Password?</div>
+        </div>
+
+        <!-- Sign-up Form -->
+        <div id="signup" style="display: none;">
+            <h2>Sign Up</h2>
+                      <label class="hioi"><i>Enter Your<b> Name :</label>
+            <input type="text" id="signup-name" placeholder="New UserName" required>
+          <label  class="hii"><i>Enter Your <b>Email&password :</label>
+            <input type="email" id="signup-email" name="email" placeholder="Enter Your email" required>
+            <div class="password-container">
+                <input type="password" id="signup-password" placeholder="Enter Your Password" required>
+                <button type="button" class="toggle-password" onclick="togglePassword('signup-password')">Show</button>
+            </div>
+            <button onclick="signUp()">Sign Up</button>
+            <div class="link" onclick="showPage('signin')">Already have an account? Sign In</div>
+        </div>
+
+        <!-- Forgot Password Form -->
+        <div id="forgot-password" style="display: none;">
+            <h2>Forgot Password</h2>
+            <label class="hioi" ><i>Enter Your<b> Detail:</label>
+            <input type="email" id="forgot-email" name="email" placeholder="Enter your Email" required>
+            <button onclick="forgotPassword()">Reset Password</button>
+            <div class="link" onclick="showPage('signin')">Back to Sign In</div>
+        </div>
+    </div>
+
+    <!-- Landing Page -->
+    <div class="container1" id="landing" style="display: none;">
+         <!--<h1 >Welcome!</h1>
+            <h2>GP ADITYAPUR</H2>
+            <p>You have successfully signed in gp adityapur website.</p>
+        <video src="" controls>h</video>-->
+        <br>
+        <header>
+        <div class="header-logo">
+            <!-- Amazon India Logo -->
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Amazon_in_logo_2018.svg" alt="Amazon India Logo" />
+        </div>
+        <div class="header-nav">
+            <div class="nav-left">
+                <button>All</button>
+                <button>Best Sellers</button>
+                <button>Today's Deals</button>
+                <button>Customer Service</button>
+                <button>Prime</button>
+                <button>Amazon Pay</button>
+            </div>
+            <div class="header-search">
+                <input type="text" placeholder="Search for products, brands and more">
+                <button>Search</button>
+            </div>
+            <div class="header-user">
+                <button>Hello, Sign in</button>
+                <button>Account & Lists</button>
+                <button>Returns & Orders</button>
+                <button id="cart-button">Cart (<span id="cart-count">0</span>)</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <h2>Featured Products</h2>
+        <div class="product-list">
+            <!-- Example Indian products -->
+            <div class="product-card">
+                <img src="https://via.placeholder.com/200" alt="Product Image">
+                <h3>OnePlus 11 5G</h3>
+                <p>₹54,999</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/200" alt="Product Image">
+                <h3>Apple iPhone 15</h3>
+                <p>₹79,999</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/200" alt="Product Image">
+                <h3>LG 55-inch 4K TV</h3>
+                <p>₹45,999</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/200" alt="Product Image">
+                <h3>Havells Water Heater</h3>
+                <p>₹7,999</p>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-modal-content">
+            <h2>Your Cart</h2>
+            <ul id="cart-items">
+                <!-- Cart items will be dynamically listed here -->
+            </ul>
+            <button id="close-cart">Close</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <h3>Get to Know Us</h3>
+                <ul>
+                    <li><a href="#">About Amazon India</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press Releases</a></li>
+                    <li><a href="#">Amazon Cares</a></li>
+                    <li><a href="#">Gift a Smile</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Connect with Us</h3>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Make Money with Us</h3>
+                <ul>
+                    <li><a href="#">Sell on Amazon</a></li>
+                    <li><a href="#">Amazon Global Selling</a></li>
+                    <li><a href="#">Become an Affiliate</a></li>
+                    <li><a href="#">Fulfillment by Amazon</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+         <div class="link">
+            <a href="#" id="logout">Logout</a>
+            
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

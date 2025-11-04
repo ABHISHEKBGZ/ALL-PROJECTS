@@ -1,0 +1,246 @@
+*{
+    padding:0px;
+    margin:0px;
+    text-DECORATION:NONE;
+    font-family: ARIAL;
+
+}
+body{
+    background-color: transparent;
+    WIDTH:1290PX;
+    height:800px;
+    border: 1PX DOTTED rgb(47, 9, 9);
+}
+.header-top{
+    BACKGROUND-COLOR:RED;
+    MAX-HEIGHT:65PX;
+    COLOR:WHITE;
+   
+}
+.header-top li{
+    display: FLEX;
+}
+.header-top li OL{
+    MARGIN-left: 220PX;
+}
+
+
+.HEADER-MIDDLE{
+   WIDTH:1290PX;
+   HEIGHT:150PX;
+    BACKGROUND-COLOR:YELLOW;
+    display: flex;
+
+}
+.HEADER-MIDDLE #IMG{
+    border-radius: 10PX;
+    padding-TOP: 70PX;
+    MARGIN-LEFT:20PX;
+    WIDTH:50PX;
+    HEIGHT:40PX;
+   
+}
+.HEADER-MIDDLE .H-TEXT{
+    margin-top: 20PX;
+   MARGIN-LEFT:280PX;
+   WIDTH:500PX;
+   HEIGHT:0PX;
+  
+}
+
+
+.HEADER-BOTTOM LI{
+    DISPLAY:FLEX;
+}
+.HEADER-BOTTOM LI OL{
+    PADDING-LEFT:42PX;
+}
+.HEADER-BOTTOM LI OL SELECT{
+    HEIGHT:40PX;
+    WIDTH:90PX;
+    background-color: transparent;
+    border: 1PX DOTTED RED;
+}
+.HEADER-BOTTOM LI OL SELECT OPTION{
+    BACKGROUND-COLOR:RED;
+}
+
+.HEADER-BOTTOMB{
+    margin-left: 60PX;
+}
+.MIDDLE{
+    width: 1300PX;
+    height:500px;
+    display: flex;
+   
+}
+.MIDDLE IMG{
+     WIDTH: 1100PX;
+     padding:10PX  0PX 50PX 90PX;
+    display: flex;
+    flex-direction: wrap;
+    flex-wrap: wrap-reverse;
+  
+}
+
+
+.PRINICIPLE-MESSAGE {
+    margin-top: 40PX;
+    margin-bottom: 40PX;
+}
+.PRINICIPLE-MESSAGE .MESSAGE {
+     justify-content: center;
+    ALIGN-ITEMS:CENTER;
+    margin-left: 490PX;
+
+} 
+.PRINICIPLE-MESSAGE .MESSAGE .IMG{
+    margin-left: 100PX;
+    WIDTH:20PX;
+}
+.PRINICIPLE-MESSAGE  .MESSAGE1 {
+    DISPLAY:FLEX;
+}
+.PRINICIPLE-MESSAGE  .MESSAGE1 .IMG1{
+     MARGIN: 0PX 10PX 0PX 60PX;
+    WIDTH:320PX;
+}
+.PRINICIPLE-MESSAGE H4{
+    MARGIN:10PX 0PX 0PX 900PX;
+}
+
+.COURSE{
+    margin-top: 40PX;
+    margin-bottom: 40PX;
+    background-color: transparent;
+}
+.COURSE .MESSAGE {
+    justify-content: center;
+   ALIGN-ITEMS:CENTER;
+   margin-left: 550PX;
+
+} 
+.COURSE .MESSAGE .IMG{
+   margin-left: 26PX;
+   WIDTH:40PX;
+}
+.COURSE .BRANCH{
+    display: flex;
+    
+}
+.COURSE .BRANCH .CSE{
+    border-radius: 10%;
+    margin: 40PX;
+    width: 250PX;
+    height: 190PX;
+      background-color: rgb(57, 56, 56);
+
+}
+.COURSE .BRANCH .CSE IMG{
+    margin: 15% 0  0 30% ;
+    width: 95PX;
+    border-radius: 50%;
+} 
+.COURSE .BRANCH .CSE IMG:hover{
+    transform:ROTATE(300DEG) ;
+}
+.COURSE .BRANCH .CSE H3{
+    padding: 10% 0 0 11%;
+}
+.COURSE .BRANCH .MACHANICAL{
+    border-radius: 10%;
+    margin: 40PX;
+    width: 250PX;
+    height: 190PX;
+      background-color: rgb(57, 56, 56);
+}
+.COURSE .BRANCH .MACHANICAL IMG{
+    margin: 15% 0  0 30% ;
+    width: 95PX;
+}
+.COURSE .BRANCH .MACHANICAL H3{
+    padding: 10% 0 0 23%;
+}
+.COURSE .BRANCH .MATULLARGY{
+    border-radius: 10%;
+    margin: 40PX;
+    width: 250PX;
+    height: 190PX;
+      background-color: rgb(57, 56, 56);
+}
+.COURSE .BRANCH .MATULLARGY IMG{
+    margin: 15% 0  0 30% ;
+    width: 95PX;
+}
+.COURSE .BRANCH .MATULLARGY H3{
+    padding: 10% 0 0 25%;
+}
+.COURSE .BRANCH .ELECTRICAL{
+    border-radius: 10%;
+    margin: 40PX;
+    width: 250PX;
+    height: 190PX;
+      background-color: rgb(57, 56, 56);
+}
+.COURSE .BRANCH .ELECTRICAL IMG{
+    margin: 15% 0  0 30% ;
+    width: 95PX;
+}
+.COURSE .BRANCH .ELECTRICAL H3{
+    padding: 10% 0 0 25%;
+}
+
+
+.BOTTOMA IMG{
+    WIDTH:1290PX;
+    HEIGHT:180PX;
+  
+}
+
+
+.BOTTOM{
+    padding: 30PX;
+    display: flex;
+    text-decoration: none;
+    width: 1230PX;
+    height: 200PX;
+    background-color: BLACK;
+    color: rgb(4, 17, 29);
+}
+.BOTTOM LI{
+    display: flex;
+}
+.BOTTOM LI  A{
+    margin-left: 160px;
+}
+
+.FEEDBACK {
+    margin-top: 10PX;
+    margin-left: 90PX;
+    margin-TOP: 5PX;
+    color: aliceblue;
+   
+}
+.FEEDBACK INPUT{
+    WIDTH:200PX;
+    border-radius: 5%;
+    height: 22PX;
+    padding: 5PX;
+}
+
+
+.FEEDBACK textarea{
+    box-shadow:  1PX 2PX 1PX rgb(210, 210, 215), INSET -2PX -5PX 2PX rgb(50, 21, 21);
+    BORDER :NONE;
+    margin-top: 10PX;
+    width: 350PX;
+    HEIGHT: 120PX;
+    padding: 5PX;
+}
+.FEEDBACK BUTTON{
+    margin-left: 240PX;
+    width: 110PX;
+    HEIGHT:34PX;
+    background-color: rgb(9, 183, 70);
+}
+

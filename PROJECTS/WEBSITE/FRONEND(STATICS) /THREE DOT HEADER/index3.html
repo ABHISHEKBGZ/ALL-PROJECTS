@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding: 0;
+            list-style:none;
+        }
+       
+        .hello{
+            background-color: rgb(119, 118, 118);
+            color:rgb(0, 0, 0);
+            position: absolute;
+            transform:translate(-184px);
+            transition: 0.5s ease;
+            height:200%;
+            width:183px;
+            box-shadow: 4px 5px 3px rgb(155, 153, 153);
+            text-decoration: none;
+            list-style:none;
+
+        }
+        .toggle{
+        top:30px;
+        left:17px;
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            box-shadow: 4px 3px 4px rgb(233, 3, 3), inset 4px 2px 5px rgb(229, 61, 61);
+        }
+        input{
+            display:none;
+        }
+        input:checked ~ .hello{
+            transform: translate(0);
+        }
+        a{
+            text-decoration: none;
+            color: rgb(51, 48, 48);
+            font-size: 20px;
+            font-weight: 500;
+            margin:10px;
+        }
+        .active{
+            color:rgb(123, 123, 246);
+        }
+        
+        a:hover{
+            transition:0.2s ease;
+            color:rgb(123, 123, 246);
+            font-size:21px;
+            border-radius:4px ;
+            box-shadow:2px 5px 2px rgb(87, 84, 84), inset -1px -3px 2px rgb(104, 102, 102);
+        }
+       
+    </style>
+</head>
+<body>
+    <label >
+    <input type="checkbox">
+    <div class="toggle">
+    </div>
+    
+    <div class="hello">
+        <h1 Style="margin-left:34px; margin-top:30px;"><b>Menu</b></h1>
+        <ul style="margin:50px 20px;">
+            <li style="margin:10px;">
+         <a href="#"  class="active" >Home</a>
+            </li>
+            <li style="margin:10px;">
+            <a href="#">Explore </a>
+            </li>
+            <li style="margin:10px;">
+                <a href="#">Blog</a>
+            </li>
+            <li style="margin:10px;">
+                <a href="#">Store</a>
+            </li>
+        </ul>
+    </div>
+    
+
+
+
+    <section>
+        <div class="ho">
+        <h1 class="ho-h1"> Home Page</h1>
+        </div>
+        <div class="head">
+        <div style="display:flex;">
+            <div class="box1 m"></div>
+            <div class="box2 m"></div>
+            <div class="box3 m"></div>
+        </div>
+        <div style="display:flex;">
+            <div class="box4 m"></div>
+            <div class="box5 m"></div>
+            <div class="box6 m"></div>
+        </div>
+            <div style="display:flex;">
+                <div class="box4 m"></div>
+                <div class="box5 m"></div>
+                <div class="box6 m"></div> 
+        </div>
+    </div>
+    </section>
+</label>
+<style>
+    .m:hover{
+        transition: 0.2s ease-in-out;
+      background-color: rgb(153, 153, 252);
+      border-radius: 10px;
+    }
+
+    .head{
+        margin-bottom: 150px;
+    }
+    .ho-h1{
+        text-align: center;
+        font-size:40px;
+    }
+    .box1{
+        margin-top: 140px;
+        margin-left: 150px;
+        height:140px;
+        width:140px;
+        background-color: rgb(165, 87, 87);
+        box-shadow: 2px 2px 2px rgb(63, 58, 58), inset -1px -1px 1px rgb(53, 24, 24);
+    }
+    .box2{
+        margin-top: 140px;
+        margin-left: 150px;
+        height:140px;
+        width:140px;
+        background-color:  rgb(165, 87, 87);
+        box-shadow: 2px 2px 2px rgb(63, 58, 58), inset -1px -1px 1px rgb(53, 24, 24);
+    }
+    .box3{
+        margin-top: 140px;
+        margin-left: 150px;
+        height:140px;
+        width:140px;
+        background-color:  rgb(165, 87, 87);
+        box-shadow: 2px 2px 2px rgb(63, 58, 58), inset -1px -1px 1px rgb(53, 24, 24);
+    }
+    .box4{
+        margin-top: 140px;
+        margin-left: 150px;
+        height:140px;
+        width:140px;
+        background-color:  rgb(165, 87, 87);
+        box-shadow: 2px 2px 2px rgb(63, 58, 58), inset -1px -1px 1px rgb(53, 24, 24);
+    }
+    .box5{
+        margin-top: 140px;
+        margin-left: 150px;
+        height:140px;
+        width:140px;
+        background-color:  rgb(165, 87, 87);
+        box-shadow: 2px 2px 2px rgb(63, 58, 58), inset -1px -1px 1px rgb(53, 24, 24);
+    }
+    .box6{
+        margin-top: 140px;
+        margin-left: 150px;
+        height:140px;
+        width:140px;
+        background-color:  rgb(165, 87, 87);
+        box-shadow: 2px 2px 2px rgb(63, 58, 58), inset -1px -1px 1px rgb(53, 24, 24);
+    }
+</style>
+</body>
+</html>

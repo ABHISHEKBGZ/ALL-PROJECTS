@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khoj Mitra</title>
+  
+  <style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Castellar', serif;
+        /* font-family: 'Segoe UI','Castellar', sans-serif; */
+        text-decoration: none;
+        }
+
+    body {
+        background: #fffaf4;
+        color: #2a2a2a;
+        padding: 0 1rem;
+        }
+    .hero h2{
+            display: flex;
+            align-items: center;
+            text-align:center ;
+            justify-content: center;
+            margin: 10px 0px;
+        }
+    .search-bar {
+           width:100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 10px 0px;
+        }
+    .search-bar div{
+           width:95%;
+           border: 2px solid rgb(169, 167, 167);
+           border-radius: 18px;
+    }
+    .search-bar div:focus-within {
+        outline: 2px solid rgb(98, 115, 114);
+        box-shadow: 0 0 5px rgb(98, 115, 114);
+        }
+
+    .search-bar input{
+        background-color: #fff;
+        width:75.9%;
+        height:35px;
+        font-size:15px;
+        border:none;
+        }
+    .search-bar input:focus {
+            outline: none;
+            box-shadow: none;
+            }
+    .search-bar .search-btn1{
+            background-color: #fff;
+            font-size:15px;
+            padding: 9px;
+            border: none;
+            border-radius: 10px 0px 0px 10px;
+        }
+    .search-bar .search-btn2{
+            font-size:15px;
+            border: none;
+            background-color: rgb(97, 61, 10);
+            border-radius: 0px 10px 10px 0px;
+            padding: 9px;
+            
+        }
+    .cards{
+            margin-top: 30px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: center;
+             gap: 1rem;
+            flex-wrap: wrap;
+            width: 100%;
+
+        }
+    .cards .card {
+            border-radius: 18px ;
+            margin: 2px;
+            width:180px;
+            height:350px;
+            box-shadow: 0px 0px 10px  rgb(230, 225, 225);
+        }
+    .cards .card img{
+            border-radius: 18px 18px 0px 0px;
+            width: 100%;
+            height:63%;
+        }
+    .cards .card h2{
+        font-size: 20px;
+        }
+    .cards .card p{
+        font-size: 15px;
+        }
+        /* Navbar */
+        .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 0;
+        }
+
+        .logo {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        }
+
+        .logo img {
+        width: 30px;
+        height: 30px;
+        }
+
+        .logo span {
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: #8b4f00;
+        }
+
+        .nav-links {
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+        }
+
+        .nav-links a {
+        text-decoration: none;
+        color: #333;
+        font-size: 1rem;
+        }
+
+        .signin-btn {
+        padding: 0.4rem 0.8rem;
+        border: 1px solid #ccc;
+        background: transparent;
+        border-radius: 5px;
+        cursor: pointer;
+        }
+
+        /* Hero */
+        .hero {
+        text-align: center;
+        margin-top: 1rem;
+        }
+
+    .hero .learn-btn {
+            padding: 10px 20px 10px 20px ;
+            border-radius: 8px;
+            font-size: 17px;
+            color:black;
+            background-color: rgb(173, 160, 128);
+        }
+
+   @media screen and (min-width: 768px) {
+  body {
+    padding: 0 3rem;
+  }
+
+  .hero h2 {
+    font-size: 2.5rem;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .search-bar div{
+           width:37.5%;
+    }
+  .search-bar input {
+    width: 400px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .search-bar .search-btn1,
+  .search-bar .search-btn2 {
+    font-size: 16px;
+    padding: 10px 12px;
+  }
+
+  .cards {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+
+  .cards .card {
+    width: 270px;
+    height: 400px;
+  }
+
+  .cards .card img {
+    height: 65%;
+  }
+
+  .cards .card h2 {
+    font-size: 22px;
+  }
+
+  .cards .card p {
+    font-size: 16px;
+  }
+
+  .hero .learn-btn {
+    font-size: 18px;
+    padding: 12px 24px;
+  }
+
+  .navbar {
+    padding: 1rem 2rem;
+  }
+
+  .nav-links a {
+    font-size: 1.1rem;
+  }
+
+  .signin-btn {
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo.png" alt="Khoj Mitra" />
+      <span>Khoj Mitra</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <button class="signin-btn">Sign in</button>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <h2>Find trusted home service <br>
+    partners & shop online.</h2>
+
+    <div class="search-bar">
+        <div>
+            <button class="search-btn1">&#128269;</button>
+            <input type="text" placeholder=" Search for services or products " />
+            <button class="search-btn2">&#128269;</button>
+        </div>
+    </div>
+
+    <section class="cards">
+      <div class="card">
+        <img src="photo_2025-07-22 09.11.52.jpeg" alt="Home Services" />
+        <h2>Home Services</h2>
+        <p>Connect with reliable <br> professionals for your <br> home maintenance <br> and  repairs.</p>
+      </div>
+      <div class="card">
+        <img src="photo_2025-07-22 09.11.57.jpeg" alt="Online Shopping" />
+        <h2>Online Shopping</h2>
+        <p>Browse and purchase a <br> variety of products from <br>local businesses.</p>
+      </div>
+       <div class="card card1">
+            <img src="photo_2025-07-22 09.11.57.jpeg" alt="Online Shopping" />
+            <h2>Online Shopping</h2>
+            <p>Browse and purchase a <br> variety of products from <br>local businesses.</p>
+        </div>
+
+        <div class="card card1">
+            <img src="photo_2025-07-22 09.11.57.jpeg" alt="Online Shopping" />
+            <h2>Online Shopping</h2>
+            <p>Browse and purchase a <br> variety of products from <br>local businesses.</p>
+        </div>
+        <div class="card">
+        <img src="photo_2025-07-22 09.11.52.jpeg" alt="Home Services" />
+        <h2>Home Services</h2>
+        <p>Connect with reliable <br> professionals for your <br> home maintenance <br> and  repairs.</p>
+      </div>
+      <div class="card">
+        <img src="photo_2025-07-22 09.11.57.jpeg" alt="Online Shopping" />
+        <h2>Online Shopping</h2>
+        <p>Browse and purchase a <br> variety of products from <br>local businesses.</p>
+      </div>
+       <div class="card card1">
+            <img src="photo_2025-07-22 09.11.57.jpeg" alt="Online Shopping" />
+            <h2>Online Shopping</h2>
+            <p>Browse and purchase a <br> variety of products from <br>local businesses.</p>
+        </div>
+
+        <div class="card card1">
+            <img src="photo_2025-07-22 09.11.57.jpeg" alt="Online Shopping" />
+            <h2>Online Shopping</h2>
+            <p>Browse and purchase a <br> variety of products from <br>local businesses.</p>
+        </div>
+
+    </section>
+
+    <a href="#" class="learn-btn">Learn more about us</a>
+  </main>
+</body>
+</html>

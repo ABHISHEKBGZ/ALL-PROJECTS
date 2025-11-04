@@ -1,0 +1,76 @@
+<!DOCTYPE HTML>
+<HTML>
+    <HEAD>
+        <LINK REL="STYLESHEET" HREF="STYLE.CSS">
+            
+    </HEAD>
+    <BODY>
+       <!--<H1 class="TEXT-CENTER">WELCOME TO CALCULATOR</H1>-->
+       <div class="CONTAINER1">
+            <div class="CONTAINER">
+                <div class="cal"></div>
+                <DIV class="ROW">
+                    <INPUT CLASS="input" TYPE="TEXT" placeholder="0">
+                </DIV>
+                <div class="ROW">
+                    <button class="BUTTON BUTTON1">C</button>
+                    <button class=" BUTTON BUTTON1">%</button>
+                    <button class="BUTTON BUTTON1">M+</button>
+                    <button class="BUTTON BUTTON1">M-</button>
+                </div>
+                <div class="ROW">
+                    <button class="BUTTON">7</button>
+                    <button class="BUTTON">8</button>
+                    <button class="BUTTON">9</button>
+                    <button class="BUTTON BUTTON1" >*</button>
+                </div>
+                <div class="ROW">
+                    <button class="BUTTON">4</button>
+                    <button class="BUTTON">5</button>
+                    <button class="BUTTON">6</button>
+                    <button class="BUTTON BUTTON1">/</button>
+                </div>
+                <div class="ROW">
+                    <button class="BUTTON">1</button>
+                    <button class="BUTTON">2</button>
+                    <button class="BUTTON">3</button>
+                    <button class="BUTTON BUTTON1">+</button>
+                </div>
+                <div class="ROW">
+                    <button class="BUTTON">0</BUTTON>
+                    <button class="BUTTON">,</button>
+                    <button class="BUTTON " style="background-color: rgb(255, 136, 0);">=</button>
+                    <button class="BUTTON ">-</button>
+                </div>
+            </div>
+            </div>
+            </div>
+        </div>
+        <SCRIPT >
+            let string= "";
+let buttons=document.querySelectorAll('.BUTTON');
+Array.from(buttons).forEach((button)=>{
+    button.addEventListener('click', (e)=>{
+        if(e.target.innerHTML == '=')
+        {
+            string=eval(string);
+            document.querySelector('input').value=string;
+
+        }
+        else if(e.target.innerHTML == 'C')
+        {
+            string=""
+            document.querySelector('input').value=string;
+
+        }
+        else{
+    console.log(e.target)
+    string=string+e.target.innerHTML;
+    document.querySelector('input').value=string;
+        }
+    })
+})
+        </SCRIPT>
+    </BODY>
+    
+</HTML>

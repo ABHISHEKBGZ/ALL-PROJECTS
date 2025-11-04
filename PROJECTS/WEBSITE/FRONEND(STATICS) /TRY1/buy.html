@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+  a{
+    text-decoration:none;
+  }
+    img{
+      overflow: hidden; /* Ensures content stays within the boundaries */
+     
+            object-fit: cover;
+
+            /* Mask for fading edges */
+            mask-image: radial-gradient(circle, rgba(0, 0, 5,0.2) 80%, rgba(0, 0, 0, 20) 100%);
+            mask-composite: exclude;
+            -webkit-mask-image: radial-gradient(circle, rgba(0, 0, 0, 20) 80%, rgba(0, 0, 0,0.1) 100%);
+            -webkit-mask-composite: exclude;
+
+            /* Adjust overall image opacity if needed */
+            opacity: 1;
+      border-radius:5px;
+      width:400px;
+      height:120px;
+    
+    }
+   .button{
+     color:white;
+  border-radius:5px;
+  width:90px;
+  height:30px;
+  padding-top:5px;
+  padding-left: 12px;
+  background-color:orange;
+  display:flex;
+  Margin-left:2px;
+}
+.p{
+  width:300px;
+  height:30px;
+}
+.dis{
+  margin-bottom:100px;
+  margin-left:230px;
+  height:30px;
+  width:45px;
+ background-color:red;
+}
+.py{
+  display:flex;
+  align-items: right;
+}
+.bu{
+  margin-top:20px;
+  display:flex;
+}
+
+
+  </style>
+</head>
+
+<body>
+  <a href="b.html">Back</a>
+
+  <div class="py">
+<img src="/a/1000036308.png"></img>
+<p class="p">This is a best product<br><br> 
+<a href="#" >Special price</a>
+<br>
+<br>
+325</p>
+
+</div>
+
+</div>
+
+<div class="bu">
+  <a href="cart.html" class="button">Add To Cart</a>
+  <a href="payment.html" class="button">buyNow</a>
+</div>
+</body>
+
+</html>

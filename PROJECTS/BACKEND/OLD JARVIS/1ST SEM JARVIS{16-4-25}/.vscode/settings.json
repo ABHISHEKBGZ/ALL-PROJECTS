@@ -1,0 +1,34 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "LOCAL",
+            "username": "root",
+            "password": "615737712588",
+            "connectionTimeout": 50,
+            "database": "127.0.0.1"
+        },
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "previewLimit": 50,
+            "server": "127.0.0.1",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "HELLO",
+            "username": "root",
+            "database": "LOCAL",
+            "connectionTimeout": 20,
+            "password": ""
+        }
+    ]
+}

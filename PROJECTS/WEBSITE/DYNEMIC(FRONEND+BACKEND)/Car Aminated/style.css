@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    animation: shakebody linear 6s infinite;
+    overflow: hidden;
+}
+.sky{
+    height:100vh;
+    width:100%;
+    background-repeat: no-repeat;
+    position:absolute;
+    background-image: url(background.jpg);
+}
+.trees{
+    height:100vh;
+    width:100%;
+    background-size: cover;
+    background-image: url(trees.png);
+    position:absolute;
+    top: -144px;
+}
+.track{
+    height:30vh;
+    width:800000vw;
+    top:70vh;
+     background-repeat: repeat-x;
+     position: absolute;
+
+    background-image: url(track.png);
+    animation: carmove linear 6s infinite;
+}
+.car{
+
+        height:100px;
+        width:380px;
+        background-size: cover;
+        background-repeat: no-repeat;
+        position:absolute;
+        background-image: url(car_body.png);
+        left:300px;
+        bottom: 30vh;
+        animation: shake linear .3s infinite;
+    
+}
+
+.wheel1  img{
+    width:70px;
+    position: relative;
+    top:41px;
+    left:46px;
+    animation: wheelRotation linear .16s infinite;
+}
+.wheel2  img{
+    width:70px;
+    position: relative;
+    top:-32px;
+    left:237px;
+    animation: wheelRotation linear .16s infinite;
+}
+
+
+@keyframes wheelRotation
+{
+   100%{
+    transform: rotate(360deg);
+   }
+}
+
+@keyframes carmove
+{
+   100%{
+    transform: translatex(-500vw);
+   }
+}
+@keyframes shake
+{
+   0%{
+    transform: translatey(-5px);
+   }
+   50%{
+    transform: translatey(5px);
+   }
+   0%{
+    transform: translatey(-5px);
+   }
+}
+@keyframes shakebody
+{
+   0%{
+    transform: translatey(-50px);
+   }
+   50%{
+    transform: translatey(50px);
+   }
+   0%{
+    transform: translatey(-50px);
+   }
+}

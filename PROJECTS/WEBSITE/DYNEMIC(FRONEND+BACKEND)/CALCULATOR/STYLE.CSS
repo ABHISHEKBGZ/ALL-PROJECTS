@@ -1,0 +1,67 @@
+.TEXT-CENTER{
+    text-align: center;
+    align-items: center;
+}
+.CONTAINER{
+    margin: auto;
+   DISPLAY:FLEX;
+   FLEX-DIRECTION:COLUMN;
+   ALIGN-ITEMS:CENTER;
+   border:2px solid rgb(72, 71, 71);
+   width:299px;
+   height:470px;
+   border-radius:15px;
+   background-color:  rgb(36, 35, 35);
+   box-shadow: 2px 2px 2px  red;
+}
+HTML,BODY{
+    padding: 0;
+    color:white;
+    background-color: black;
+    FONT-FAMILY:'ROBOTO';
+    height: 100%;
+    WIDTH:100%;
+}
+.BUTTON{
+    background-color:#242323;
+    color: #fff;
+    width:59px;
+    padding: 20PX;
+    MARGIN:0 3PX;
+    border:none;
+    box-shadow:2px 2px 2px brown;
+    BORDER-RADIUS:50%;
+    CURSOR:POINTER;
+
+}
+.ROW{
+    MARGIN:8PX 0;
+}
+.ROW .input{
+    box-shadow:inset -1px -1px 1px  red;
+    color: #fff;
+    FONT-SIZE:19PX;
+   text-align: right;
+    border:none;
+    background-color: rgb(36, 35, 35);
+    width:270px;
+    height:37px;
+    border-radius: 10px;
+    padding-right:20px;
+}
+.BUTTON1{
+    width:59px;
+    padding: 20PX;
+    MARGIN:0 3PX;
+   border:none;
+    BORDER-RADIUS:50%;
+    CURSOR:POINTER;
+    color:green;
+    font-size: 20PX;
+}
+.cal{
+    padding-top:30px;
+}
+.CONTAINER1{
+    padding-top: 80px;
+}

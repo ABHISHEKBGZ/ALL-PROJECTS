@@ -1,0 +1,47 @@
+@media (min-width: 1400px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1170px;
+    }
+}
+@media only screen and (min-width:200px) and (max-width:575px){
+    .btn-outer{
+        position: fixed;
+        background-color: rgb(250, 250, 250);
+        bottom: 0;
+        width: 100%;
+        padding: 5px 0px;
+        left: 0;
+        justify-content: center !important;
+    }
+    .whatsapp,.call{
+      padding:7px 15px;
+      font-size: 14px;
+    }
+    .banner-content h1{
+        font-weight: 700;
+         font-size: 28px;
+         text-align: center;
+         line-height: 34px;
+    }
+    .banner-content h1 br{
+        display: none;
+    }
+    .banner-content p, .banner-content ul li{
+        font-size: 14px;    
+    }
+    .bannerbutton{
+        flex-direction: column;
+    }
+    .bannerbutton button{
+        width: 100%;
+    }
+    .bannerform{
+        padding:20px
+    }
+    .highlights-section h2{
+       font-size: 28px;
+    }
+    .highlights-section p{
+        font-size: 15px;
+     }
+}

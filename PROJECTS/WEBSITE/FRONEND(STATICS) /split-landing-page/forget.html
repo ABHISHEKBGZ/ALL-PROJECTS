@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <STYLE>
+       .FORGET-PASSWORD{
+            margin-top: 150PX;
+            MARGIN-left: 400PX;
+            width: 400PX;
+            display: FLEX;
+            FLEX-DIRECTION:COLUMN;
+            BORDER:2PX SOLID rgb(77, 75, 75);
+            COLOR:rgb(41, 31, 31);
+            height: 350PX;
+            background-color: rgba(33, 39, 45, 0.03);
+        }
+        .FORGET-PASSWORD H2{
+            text-align: center;
+            align-items: CENTER;
+        }
+        
+        .FORGET-PASSWORD FORM{
+            margin-top: 50PX;
+        }
+
+        .form-control {
+  position: relative;
+  margin: 10px 90PX 30px;
+  width: 300px;
+}
+
+.form-control input {
+  background-color: transparent;
+  border: 0;
+  border-bottom: 2px #2a2929 solid;
+  display: block;
+  width: 80%;
+  padding: 15px 0;
+  font-size: 18px;
+  color: #fff;
+  position: relative;
+  z-index: 100;
+}
+
+.form-control input:focus,
+.form-control input:valid {
+  outline: 0;
+  border-bottom-color: lightblue;
+}
+
+.form-control label {
+  position: absolute;
+  top: 1px;
+  left: 0;
+  pointer-events: none;
+}
+
+.form-control label span {
+  display: inline-block;
+  font-size: 18px;
+  min-width: 5px;
+  transition: 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.form-control input:focus ~ label span,
+.form-control input:valid ~ label span {
+  color: lightblue;
+  transform: translateY(-20px);
+}
+
+button{
+    margin-left: 90PX;
+    WIDTH:230PX;
+    HEIGHT:60PX;
+    background-color: rgb(117, 114, 114);
+}
+button:HOVER{
+    background-COLOR: rgb(9, 101, 9);
+}
+    </STYLE>
+</head>
+<body>
+    <div class="FORGET-PASSWORD">
+        <H2>FORGET PASSWORD</H2>
+    <form>
+            <div class="form-control">
+              <input type="text" required>
+              <label>Email</label>
+            </div>
+            <button><a href="index1.html" style="text-decoration: none;">GET OTP</button></a>
+    </form>
+</div>
+<script src="scriptS.js"></script>
+</body>
+</html>

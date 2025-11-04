@@ -1,0 +1,1538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediConnect | Health Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #0d9488;
+            --accent: #10b981;
+            --light: #f8fafc;
+            --dark: #0f172a;
+            --text: #334155;
+            --gray: #94a3b8;
+            --light-gray: #e2e8f0;
+            --card-bg: #ffffff;
+            --emergency: #ef4444;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f5f9;
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 1.2rem 0;
+            transition: var(--transition);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo i {
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-right: 10px;
+        }
+
+        .logo-text {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 1.8rem;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: var(--transition);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 1.8rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(37, 99, 235, 0.1);
+        }
+
+        .btn-accent {
+            background: var(--accent);
+            color: white;
+        }
+
+        .btn-accent:hover {
+            background: #059669;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3);
+        }
+
+        .btn-emergency {
+            background: var(--emergency);
+            color: white;
+            padding: 0.9rem 2rem;
+            font-weight: 600;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(239, 68, 68, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 6rem 0 4rem;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(13, 148, 136, 0.05) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -30%;
+            width: 800px;
+            height: 800px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(37, 99, 235, 0.1) 0%, rgba(255, 255, 255, 0) 70%);
+            z-index: 0;
+        }
+
+        .hero-container {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero-image {
+            flex: 1;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3.2rem;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            color: var(--dark);
+        }
+
+        .hero h1 span {
+            color: var(--primary);
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            color: var(--text);
+            max-width: 600px;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .stat-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .stat-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(37, 99, 235, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 1.3rem;
+        }
+
+        .stat-text h3 {
+            font-size: 1.8rem;
+            color: var(--primary);
+        }
+
+        .stat-text p {
+            font-size: 0.9rem;
+            color: var(--gray);
+            margin: 0;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Services Section */
+        .section {
+            padding: 5rem 0;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 4rem;
+        }
+
+        .section-header h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: var(--gray);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-icon {
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: white;
+        }
+
+        .service-content {
+            padding: 1.8rem;
+        }
+
+        .service-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+
+        .service-content p {
+            margin-bottom: 1.5rem;
+            color: var(--text);
+        }
+
+        /* Appointments Section */
+        .appointments {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            padding: 5rem 0;
+            color: white;
+        }
+
+        .appointments-container {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .appointments-image {
+            flex: 1;
+        }
+
+        .appointments-content {
+            flex: 1;
+        }
+
+        .appointments h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .appointments p {
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .app-steps {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .step {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .step-number {
+            min-width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: white;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+        }
+
+        .appointments-image img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Doctors Section */
+        .doctors-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .doctor-card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .doctor-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .doctor-image {
+            height: 280px;
+            background: var(--light-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: var(--primary);
+        }
+
+        .doctor-info {
+            padding: 1.8rem;
+            text-align: center;
+        }
+
+        .doctor-info h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+        }
+
+        .doctor-info p {
+            color: var(--secondary);
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .doctor-info .rating {
+            color: #f59e0b;
+            margin-bottom: 1.2rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background-color: var(--light);
+        }
+
+        .testimonials-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--light-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+
+        .testimonial-info h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .testimonial-info p {
+            color: var(--gray);
+        }
+
+        .testimonial-content p {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+
+        .testimonial-rating {
+            color: #f59e0b;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 5rem 0 2rem;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 0.8rem;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--accent);
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-column a {
+            color: var(--gray);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-column a:hover {
+            color: var(--accent);
+            padding-left: 5px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .contact-icon {
+            color: var(--accent);
+            font-size: 1.2rem;
+            margin-top: 3px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            transition: var(--transition);
+        }
+
+        .social-icons a:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        /* Auth Pages */
+        .auth-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(13, 148, 136, 0.05) 100%);
+        }
+
+        .auth-card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+            padding: 3rem;
+        }
+
+        .auth-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .auth-header h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+        }
+
+        .auth-header p {
+            color: var(--gray);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--dark);
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid var(--light-gray);
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus {
+            border-color: var(--primary);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+        }
+
+        .form-options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .remember-me {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .forgot-password {
+            color: var(--primary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .forgot-password:hover {
+            text-decoration: underline;
+        }
+
+        .auth-footer {
+            text-align: center;
+            margin-top: 1.5rem;
+            color: var(--gray);
+        }
+
+        .auth-footer a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .auth-footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Dashboard */
+        .dashboard {
+            min-height: 100vh;
+            padding: 2rem 0;
+        }
+
+        .dashboard-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .dashboard-header h1 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--dark);
+        }
+
+        .welcome-message {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+        }
+
+        .welcome-message h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .dashboard-card {
+            background: white;
+            border-radius: 15px;
+            padding: 1.5rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .dashboard-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--dark);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .appointment-list {
+            list-style: none;
+        }
+
+        .appointment-item {
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--light-gray);
+        }
+
+        .appointment-item:last-child {
+            border-bottom: none;
+        }
+
+        .appointment-item h4 {
+            margin-bottom: 0.3rem;
+            color: var(--dark);
+        }
+
+        .appointment-item p {
+            color: var(--gray);
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .appointment-status {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-top: 0.5rem;
+        }
+
+        .status-confirmed {
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--success);
+        }
+
+        .status-pending {
+            background: rgba(245, 158, 11, 0.1);
+            color: var(--warning);
+        }
+
+        .status-cancelled {
+            background: rgba(239, 68, 68, 0.1);
+            color: var(--emergency);
+        }
+
+        .medication-list {
+            list-style: none;
+        }
+
+        .medication-item {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid var(--light-gray);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .medication-item:last-child {
+            border-bottom: none;
+        }
+
+        .medication-name {
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .medication-dosage {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        .btn-logout {
+            background: var(--emergency);
+            color: white;
+        }
+
+        .btn-logout:hover {
+            background: #dc2626;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero-container,
+            .appointments-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-content {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .hero-btns {
+                justify-content: center;
+            }
+
+            .hero-stats {
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            nav ul {
+                gap: 1.5rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+
+            .hero-btns {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Auth Container (Initially hidden) -->
+    <div id="authContainer" class="auth-container" style="display: none;">
+        <div class="auth-card">
+            <div class="auth-header">
+                <div class="logo">
+                    <i class="fas fa-heartbeat"></i>
+                    <div class="logo-text">MediConnect</div>
+                </div>
+                <h2 id="authTitle">Welcome Back</h2>
+                <p id="authSubtitle">Sign in to access your health portal</p>
+            </div>
+            <form id="authForm">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <div class="form-options">
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Remember me</label>
+                    </div>
+                    <a href="#" class="forgot-password" id="forgotPassword">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary" id="authButton">Sign In</button>
+                <div class="auth-footer">
+                    <p id="authFooterText">Don't have an account? <a href="#" id="authToggle">Sign Up</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Main App (Initially hidden) -->
+    <div id="mainApp">
+        <!-- Header -->
+        <header>
+            <div class="container header-container">
+                <div class="logo">
+                    <i class="fas fa-heartbeat"></i>
+                    <div class="logo-text">MediConnect</div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-section="dashboard">Dashboard</a></li>
+                        <li><a href="#" class="nav-link" data-section="appointments">Appointments</a></li>
+                        <li><a href="#" class="nav-link" data-section="healthRecords">Health Records</a></li>
+                        <li><a href="#" class="nav-link" data-section="doctors">Doctors</a></li>
+                        <li><a href="#" class="nav-link" data-section="services">Services</a></li>
+                    </ul>
+                </nav>
+                <div class="auth-buttons">
+                    <button class="btn btn-logout" id="logoutBtn">Logout</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="dashboard">
+            <div class="container">
+                <div class="dashboard-header">
+                    <h1>Patient Dashboard</h1>
+                    <div id="currentDate"></div>
+                </div>
+                
+                <div class="welcome-message">
+                    <h2>Welcome, <span id="userName">Sarah Johnson</span>!</h2>
+                    <p>Here's an overview of your health information and upcoming appointments.</p>
+                </div>
+                
+                <div class="dashboard-grid">
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-calendar-check"></i> Upcoming Appointments</h3>
+                        <ul class="appointment-list" id="upcomingAppointments">
+                            <!-- Appointments will be populated by JS -->
+                        </ul>
+                    </div>
+                    
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-prescription"></i> Current Medications</h3>
+                        <ul class="medication-list" id="currentMedications">
+                            <!-- Medications will be populated by JS -->
+                        </ul>
+                    </div>
+                    
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-heartbeat"></i> Health Summary</h3>
+                        <div id="healthSummary">
+                            <p>Last checkup: <strong>June 15, 2023</strong></p>
+                            <p>Blood pressure: <strong>120/80 mmHg</strong></p>
+                            <p>Weight: <strong>68 kg</strong></p>
+                            <p>BMI: <strong>22.5</strong> (Normal)</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dashboard-card">
+                    <h3><i class="fas fa-file-medical"></i> Recent Health Records</h3>
+                    <div id="recentRecords">
+                        <p>Blood Test Results (June 10, 2023) - All values within normal range</p>
+                        <p>Cardiology Consultation (May 28, 2023) - No abnormalities detected</p>
+                        <p>Annual Physical Exam (May 15, 2023) - Good overall health</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Appointments Section (Hidden by default) -->
+        <section id="appointments" class="section" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Manage Appointments</h2>
+                    <p>Schedule, view, and manage your medical appointments</p>
+                </div>
+                
+                <div class="dashboard-grid">
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-calendar-plus"></i> Book New Appointment</h3>
+                        <form id="appointmentForm">
+                            <div class="form-group">
+                                <label for="doctorSelect">Select Doctor</label>
+                                <select id="doctorSelect" class="form-group input">
+                                    <option value="">Choose a doctor</option>
+                                    <option value="1">Dr. Sarah Johnson (Cardiologist)</option>
+                                    <option value="2">Dr. Michael Chen (Neurologist)</option>
+                                    <option value="3">Dr. Emily Rodriguez (Pediatrician)</option>
+                                    <option value="4">Dr. James Wilson (Orthopedic Surgeon)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="appointmentDate">Date</label>
+                                <input type="date" id="appointmentDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="appointmentTime">Time</label>
+                                <input type="time" id="appointmentTime" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="appointmentReason">Reason for Visit</label>
+                                <textarea id="appointmentReason" rows="3" placeholder="Briefly describe the reason for your visit..." required></textarea>
+                            </div>
+                            <button type="button" class="btn btn-primary" id="bookAppointmentBtn">Book Appointment</button>
+                        </form>
+                    </div>
+                    
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-history"></i> Appointment History</h3>
+                        <ul class="appointment-list" id="appointmentHistory">
+                            <!-- Appointment history will be populated by JS -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Health Records Section (Hidden by default) -->
+        <section id="healthRecords" class="section" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Your Health Records</h2>
+                    <p>Access and manage your medical history</p>
+                </div>
+                
+                <div class="dashboard-grid">
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-file-medical-alt"></i> Medical History</h3>
+                        <ul class="appointment-list">
+                            <li class="appointment-item">
+                                <h4>Annual Physical Exam</h4>
+                                <p><i class="far fa-calendar"></i> May 15, 2023</p>
+                                <p>Results: All tests within normal range</p>
+                            </li>
+                            <li class="appointment-item">
+                                <h4>Blood Test</h4>
+                                <p><i class="far fa-calendar"></i> April 10, 2023</p>
+                                <p>Results: Cholesterol slightly elevated</p>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-prescription-bottle-alt"></i> Prescription History</h3>
+                        <ul class="medication-list">
+                            <li class="medication-item">
+                                <div>
+                                    <div class="medication-name">Atorvastatin</div>
+                                    <div class="medication-dosage">20mg daily</div>
+                                </div>
+                                <div>Prescribed: April 10, 2023</div>
+                            </li>
+                            <li class="medication-item">
+                                <div>
+                                    <div class="medication-name">Lisinopril</div>
+                                    <div class="medication-dosage">10mg daily</div>
+                                </div>
+                                <div>Prescribed: March 22, 2023</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer id="contact">
+            <div class="container">
+                <div class="footer-container">
+                    <div class="footer-column">
+                        <div class="logo">
+                            <i class="fas fa-heartbeat"></i>
+                            <div class="logo-text">MediConnect</div>
+                        </div>
+                        <p>Your trusted partner in healthcare. We provide comprehensive medical services with a focus on quality, accessibility, and patient care.</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="#" class="nav-link" data-section="dashboard">Dashboard</a></li>
+                            <li><a href="#" class="nav-link" data-section="appointments">Appointments</a></li>
+                            <li><a href="#" class="nav-link" data-section="healthRecords">Health Records</a></li>
+                            <li><a href="#" class="nav-link" data-section="doctors">Doctors</a></li>
+                            <li><a href="#" class="nav-link" data-section="services">Services</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Our Services</h3>
+                        <ul>
+                            <li><a href="#">Online Consultation</a></li>
+                            <li><a href="#">Medicine Delivery</a></li>
+                            <li><a href="#">Health Records</a></li>
+                            <li><a href="#">Appointment Booking</a></li>
+                            <li><a href="#">Emergency Services</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact Us</h3>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>123 Health Street, Medical Center, NY 10001</div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>+1 (555) 123-4567</div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>info@mediconnect.com</div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>24/7 Emergency Services</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2023 MediConnect Health Portal. All rights reserved. | Privacy Policy | Terms of Service</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Backend simulation - In a real app, this would be server-side
+        const backend = {
+            // User database
+            users: [
+                {
+                    id: 1,
+                    name: "Abhisehk kumar",
+                    email: "sarah@example.com",
+                    password: "password123",
+                    appointments: [
+                        {
+                            id: 101,
+                            doctor: "Dr. Michael Chen",
+                            specialty: "Neurologist",
+                            date: "2023-07-15",
+                            time: "10:00 AM",
+                            reason: "Follow-up consultation",
+                            status: "confirmed"
+                        },
+                        {
+                            id: 102,
+                            doctor: "Dr. Emily Rodriguez",
+                            specialty: "Pediatrician",
+                            date: "2023-07-22",
+                            time: "2:30 PM",
+                            reason: "Annual checkup",
+                            status: "confirmed"
+                        }
+                    ],
+                    medications: [
+                        { name: "Lisinopril", dosage: "10mg daily", for: "Blood pressure" },
+                        { name: "Atorvastatin", dosage: "20mg daily", for: "Cholesterol" },
+                        { name: "Vitamin D", dosage: "1000 IU daily", for: "Supplement" }
+                    ]
+                }
+            ],
+            
+            // Find user by email and password
+            authenticate: function(email, password) {
+                return this.users.find(user => 
+                    user.email === email && user.password === password
+                );
+            },
+            
+            // Create new user
+            register: function(name, email, password) {
+                const newUser = {
+                    id: this.users.length + 1,
+                    name,
+                    email,
+                    password,
+                    appointments: [],
+                    medications: []
+                };
+                this.users.push(newUser);
+                return newUser;
+            },
+            
+            // Add appointment
+            addAppointment: function(userId, appointment) {
+                const user = this.users.find(u => u.id === userId);
+                if (user) {
+                    const newAppointment = {
+                        id: Date.now(),
+                        ...appointment,
+                        status: "pending"
+                    };
+                    user.appointments.unshift(newAppointment);
+                    return newAppointment;
+                }
+                return null;
+            }
+        };
+
+        // DOM Elements
+        const authContainer = document.getElementById('authContainer');
+        const mainApp = document.getElementById('mainApp');
+        const authForm = document.getElementById('authForm');
+        const authTitle = document.getElementById('authTitle');
+        const authSubtitle = document.getElementById('authSubtitle');
+        const authButton = document.getElementById('authButton');
+        const authFooterText = document.getElementById('authFooterText');
+        const authToggle = document.getElementById('authToggle');
+        const forgotPassword = document.getElementById('forgotPassword');
+        const logoutBtn = document.getElementById('logoutBtn');
+        const userName = document.getElementById('userName');
+        const currentDate = document.getElementById('currentDate');
+        const upcomingAppointments = document.getElementById('upcomingAppointments');
+        const currentMedications = document.getElementById('currentMedications');
+        const appointmentHistory = document.getElementById('appointmentHistory');
+        const bookAppointmentBtn = document.getElementById('bookAppointmentBtn');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const appointmentForm = document.getElementById('appointmentForm');
+
+        // State
+        let currentUser = null;
+        let isLoginMode = true;
+
+        // Initialize
+        function init() {
+            // Check if user is logged in (in a real app, this would be from session/token)
+            const loggedInUser = localStorage.getItem('healthUser');
+            
+            if (loggedInUser) {
+                currentUser = JSON.parse(loggedInUser);
+                showMainApp();
+            } else {
+                showAuth();
+            }
+            
+            // Setup date
+            updateDate();
+            setInterval(updateDate, 60000); // Update every minute
+            
+            // Setup event listeners
+            setupEventListeners();
+        }
+
+        // Update date display
+        function updateDate() {
+            const now = new Date();
+            const options = { 
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit'
+            };
+            currentDate.textContent = now.toLocaleDateString('en-US', options);
+        }
+
+        // Show authentication form
+        function showAuth() {
+            authContainer.style.display = 'flex';
+            mainApp.style.display = 'none';
+            setAuthMode(true);
+        }
+
+        // Show main application
+        function showMainApp() {
+            authContainer.style.display = 'none';
+            mainApp.style.display = 'block';
+            
+            if (currentUser) {
+                userName.textContent = currentUser.name;
+                renderDashboard();
+            }
+        }
+
+        // Set authentication mode (login/signup)
+        function setAuthMode(login) {
+            isLoginMode = login;
+            
+            if (login) {
+                authTitle.textContent = 'Welcome Back';
+                authSubtitle.textContent = 'Sign in to access your health portal';
+                authButton.textContent = 'Sign In';
+                authFooterText.innerHTML = 'Don\'t have an account? <a href="#" id="authToggle">Sign Up</a>';
+                forgotPassword.style.display = 'block';
+            } else {
+                authTitle.textContent = 'Create Account';
+                authSubtitle.textContent = 'Sign up to get started with MediConnect';
+                authButton.textContent = 'Sign Up';
+                authFooterText.innerHTML = 'Already have an account? <a href="#" id="authToggle">Sign In</a>';
+                forgotPassword.style.display = 'none';
+            }
+        }
+
+        // Render dashboard content
+        function renderDashboard() {
+            if (!currentUser) return;
+            
+            // Render upcoming appointments
+            upcomingAppointments.innerHTML = '';
+            currentUser.appointments
+                .filter(appt => appt.status !== 'cancelled')
+                .sort((a, b) => new Date(a.date) - new Date(b.date))
+                .slice(0, 3)
+                .forEach(appt => {
+                    const apptItem = document.createElement('li');
+                    apptItem.className = 'appointment-item';
+                    apptItem.innerHTML = `
+                        <h4>${appt.doctor} (${appt.specialty})</h4>
+                        <p><i class="far fa-calendar"></i> ${appt.date} at ${appt.time}</p>
+                        <p><i class="far fa-comment"></i> ${appt.reason}</p>
+                        <div class="appointment-status status-${appt.status}">${appt.status.charAt(0).toUpperCase() + appt.status.slice(1)}</div>
+                    `;
+                    upcomingAppointments.appendChild(apptItem);
+                });
+            
+            // Render medications
+            currentMedications.innerHTML = '';
+            currentUser.medications.slice(0, 3).forEach(med => {
+                const medItem = document.createElement('li');
+                medItem.className = 'medication-item';
+                medItem.innerHTML = `
+                    <div>
+                        <div class="medication-name">${med.name}</div>
+                        <div class="medication-dosage">${med.dosage}</div>
+                    </div>
+                    <div>${med.for}</div>
+                `;
+                currentMedications.appendChild(medItem);
+            });
+            
+            // Render appointment history
+            appointmentHistory.innerHTML = '';
+            currentUser.appointments
+                .filter(appt => appt.status === 'completed' || appt.status === 'cancelled')
+                .slice(0, 5)
+                .forEach(appt => {
+                    const apptItem = document.createElement('li');
+                    apptItem.className = 'appointment-item';
+                    apptItem.innerHTML = `
+                        <h4>${appt.doctor} (${appt.specialty})</h4>
+                        <p><i class="far fa-calendar"></i> ${appt.date} at ${appt.time}</p>
+                        <div class="appointment-status status-${appt.status}">${appt.status.charAt(0).toUpperCase() + appt.status.slice(1)}</div>
+                    `;
+                    appointmentHistory.appendChild(apptItem);
+                });
+        }
+
+        // Handle authentication form submission
+        function handleAuthSubmit(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            
+            if (isLoginMode) {
+                // Login
+                const user = backend.authenticate(email, password);
+                if (user) {
+                    currentUser = user;
+                    localStorage.setItem('healthUser', JSON.stringify(user));
+                    showMainApp();
+                } else {
+                    alert('Invalid email or password. Please try again.');
+                }
+            } else {
+                // Signup
+                const name = email.split('@')[0]; // Simple name generation
+                const newUser = backend.register(name, email, password);
+                if (newUser) {
+                    currentUser = newUser;
+                    localStorage.setItem('healthUser', JSON.stringify(newUser));
+                    showMainApp();
+                    alert('Account created successfully! Welcome to MediConnect.');
+                } else {
+                    alert('Could not create account. Please try again.');
+                }
+            }
+        }
+
+        // Handle book appointment
+        function handleBookAppointment() {
+            const doctorSelect = document.getElementById('doctorSelect');
+            const doctorText = doctorSelect.options[doctorSelect.selectedIndex].text;
+            const date = document.getElementById('appointmentDate').value;
+            const time = document.getElementById('appointmentTime').value;
+            const reason = document.getElementById('appointmentReason').value;
+            
+            if (!doctorSelect.value || !date || !time || !reason) {
+                alert('Please fill in all fields');
+                return;
+            }
+            
+            const [doctor, specialty] = doctorText.split(' (');
+            const appointment = {
+                doctor,
+                specialty: specialty.replace(')', ''),
+                date,
+                time,
+                reason,
+                status: "pending"
+            };
+            
+            const newAppointment = backend.addAppointment(currentUser.id, appointment);
+            if (newAppointment) {
+                // Update localStorage
+                localStorage.setItem('healthUser', JSON.stringify(currentUser));
+                
+                // Refresh dashboard
+                renderDashboard();
+                
+                // Show confirmation
+                alert(`Appointment booked with ${doctor} on ${date} at ${time}`);
+                
+                // Reset form
+                appointmentForm.reset();
+            } else {
+                alert('Failed to book appointment. Please try again.');
+            }
+        }
+
+        // Handle navigation
+        function handleNavigation(e) {
+            e.preventDefault();
+            const section = this.getAttribute('data-section');
+            
+            // Hide all sections
+            document.querySelectorAll('.dashboard, .section').forEach(el => {
+                el.style.display = 'none';
+            });
+            
+            // Show selected section
+            document.getElementById(section).style.display = 'block';
+            
+            // Update active nav link
+            navLinks.forEach(link => {
+                link.parentElement.classList.remove('active');
+            });
+            this.parentElement.classList.add('active');
+        }
+
+        // Setup event listeners
+        function setupEventListeners() {
+            // Auth form
+            authForm.addEventListener('submit', handleAuthSubmit);
+            
+            // Auth mode toggle
+            authToggle.addEventListener('click', (e) => {
+                e.preventDefault();
+                setAuthMode(!isLoginMode);
+            });
+            
+            // Logout
+            logoutBtn.addEventListener('click', () => {
+                localStorage.removeItem('healthUser');
+                currentUser = null;
+                showAuth();
+            });
+            
+            // Book appointment
+            bookAppointmentBtn.addEventListener('click', handleBookAppointment);
+            
+            // Navigation
+            navLinks.forEach(link => {
+                link.addEventListener('click', handleNavigation);
+            });
+        }
+
+        // Initialize the application
+        init();
+    </script>
+</body>
+</html>

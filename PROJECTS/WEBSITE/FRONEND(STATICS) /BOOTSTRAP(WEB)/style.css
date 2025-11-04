@@ -1,0 +1,102 @@
+.call{
+    border: none;
+    padding: 10px 10px;
+    border-radius: 5px;
+    color: aliceblue;
+    background: linear-gradient(to right, #0ACEFF,#2699FB);
+}
+.whatsapp{
+    border: 1px solid rgb(25, 168, 77);
+    padding: 10px 10px;
+    border-radius: 5px;
+    color: rgb(25, 168, 77);
+    background: transparent;
+}
+.whatsapp:hover{
+     background-color: rgb(11, 61, 30);
+}
+.banner-content h1{
+    font-weight: 700;
+     font-size: 52px;
+}
+.banner-content h1 span{
+    color: rgb(32, 117, 187);
+}
+.banner-content  p{
+    font-size: 22px;
+}
+.banner-content ul li{
+    list-style: none;
+    font-size: 22px;
+}
+.banner-content ul li i{
+     color: rgb(32, 117, 187);
+}
+.bannerbutton button{
+    width: 50%;
+}
+.bannerbutton button:first-child{
+    border: #2699Fb;
+    background: linear-gradient(to right,#0ACEFF,#2699FB);
+    border-radius: 5px;
+    padding: 10px 0;
+}
+.bannerbutton button{
+    border-radius: 5px;
+    padding: 10px 0;
+}
+.bannerform{
+    padding:40px;
+    border-radius: 10px;
+}
+.bannerform h3{
+    font-size: 18px;
+    font-weight: 700;
+}
+.bannerform p{
+    font-size: 12px;
+}
+.bannerform  .btna{
+    border-radius: 5px;
+    border: none;
+    color: #fff;
+    width: 100%;
+    padding:10px 0px;
+    background: linear-gradient(to right,#0ACEFF,#2699FB);
+}
+.countersection div h2{
+    font-size: 30px;
+    font-weight: 700;
+    color:#2699FB;
+}
+.highlights-section{
+    background-color: #f7faff;
+}
+.highlights-section h2{
+    color: #0a2134;
+   font-size: 36px;
+   font-weight: 700;
+}
+.highlights-section p{
+    font-size: 18px;
+}
+.Highlightsitem h4{
+    font-size: 20px;
+    font-weight: 600;
+}
+.Highlightsitem {
+    font-size: 15px;
+}
+#navbarNavAltMarkup  div a{
+    color: #153841;
+    font-weight: 700;
+}
+.tabitemcontent ul li{
+    list-style: none;
+}
+.tabmysystem .nav-tabs .nav-item.show .nav-link, .nav-tabs .nav-link.active{
+    background-color: #f2f4f7;
+    color: black;
+    border-bottom: 2px solid blue;
+    border-radius: 0px;
+}

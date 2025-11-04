@@ -1,0 +1,781 @@
+*{
+    text-decoration: none;
+    list-style: none;
+}
+.navbar{
+    position: fixed;
+    text-decoration:none;
+    width:98.8%;
+}
+.navbar li{
+    padding-right: .9rem;
+    background-color:rgb(7, 44, 7);
+    display: flex;
+    font-size: 100%;
+    height:5%;
+    color:white;
+}
+.navbar li .home{
+
+    padding-left: 40%;
+}
+.navbar li .home1{
+    transition:0.3s ease-in-out ;
+}
+.navbar li .home1:hover{
+    color:rgb(145, 145, 244);
+}
+.navbar li .search{
+    margin-top: .4rem;
+    padding: .2rem;
+    margin-left: 7px;
+    margin-right: 3px;
+    width:10%;
+   height:28px;
+   border-radius: 50px;
+   border:1px solid #fff;
+}
+
+
+
+.hero{
+    padding-left: 17%;
+    display: flex;
+padding-top: 20%;
+padding-bottom: 20%;
+ background-color: #9dab9585;
+}
+.hero li img{
+    margin-left: 125px;
+    width: 450px;
+}
+.hero li a{
+    border-radius: 30px;
+    background-color: aquamarine;
+    padding: 15px 30px 15px;
+    margin-left: 5px;
+    color: #000;
+    border:2px solid transparent;
+    transition:0.2s ease-in-out ;
+}
+.hero li a:hover{
+    background-color: transparent;
+    border:2px solid #fff
+}
+.hero li h3{
+    font-size: 20px;
+    color: aquamarine;
+}
+.hero li h1{
+    font-size: 40px;
+}
+.hero li p{
+    font-size: .9rem;
+    margin-bottom: 30px;
+}
+
+
+.book-categories{
+    margin: 90px 0px 90px;
+}
+.book-categories h2{
+    font-size: 29px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.book-categories p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+.book-categories li{
+    padding: 10px .5rem 1rem 0px;
+      display: flex;
+}
+.book-categories li ul{
+    width:70rem;
+}
+.book-categories li ul img{
+    display: flex;
+    justify-content: center;
+   padding-left: 4.5rem;
+    width:10rem;
+}
+.book-categories li ul h3{
+   padding-left: 6.5rem;
+}
+.book-categories li ul ol{
+    font-size: .9rem; 
+}
+.book-categories li  .a{
+    padding-left: 1.5rem;
+}
+.book-categories li  .b{
+    padding-left: 0px;
+}
+.book-categories li  .c{
+    padding-left: 4rem;
+}
+
+
+
+.about-us{
+    background-color: rgb(240, 249, 246);
+    display: flex;
+    padding:10rem;
+}
+.about-us  img{
+    margin-left: 2rem;
+         width:30rem;
+         height:20rem;
+}
+.about-us ul h1{
+    font-size:1.5rem;
+    margin-left: 4px;
+}
+.about-us ul p{
+    font-size:1rem;
+    margin-bottom: 40px;
+}
+.about-us ul a{
+    border-radius: 30px;
+    background-color: aquamarine;
+    padding: 15px 30px 15px;
+    margin-left: 5px;
+    color: #000;
+    border:2px solid transparent;
+    transition:0.2s ease-in-out ;
+}
+.about-us ul a:hover{
+    background-color: transparent ;
+    border:2px solid #000;
+}
+
+
+.blog{
+    height: 800PX;
+    padding:50px 250px 50px;
+}
+.blog h1{
+    display: flex;
+    justify-content: center;
+}
+.blog li{
+    display: flex;
+}
+.blog li UL{
+    background-image: url(background.jpg);
+    margin-left: 10PX;
+    background-repeat: no-repeat;
+    height: 280px;
+    width:350px;
+}
+.blog li .date{
+    margin-top: 256px;
+    border-radius: 25px;
+    padding: 15px 30px 15px;
+    width:100px;
+    color: #fff;
+    background-color: rgb(12, 65, 35);
+}
+.blog li .date1{
+    margin-top: 256px;
+    border-radius: 25px;
+    padding: 15px 30px 15px;
+    width:100px;
+    color: #fff;
+    background-color: rgb(12, 65, 35);
+}
+.blog li h2{
+    padding: 0PX;
+    margin: 0PX;
+    font-size: 23px;
+}
+
+
+.contact{
+    background-color: rgb(245, 248, 251);
+    padding:50px 180px 50px;
+}
+.contact h1{
+ margin-top:50px;
+}
+.contact form{
+    width:350px;
+    display: flex;
+    flex-direction: column;
+}
+.contact form input{
+    padding:3px;
+    border:1px solid black;
+    margin: 5px;
+    height:25px;
+}
+.contact form textarea{
+    padding:3px;
+    border:1px solid black;
+    margin: 5px;
+    height:50px;
+}
+.contact form button{
+    border:1px solid black;
+    margin: 5px;
+    height:35px;
+    border-radius:10px;
+    background-color: rgb(59, 67, 59);
+    color: #fff;
+}
+
+
+@media (max-width:500px){
+    *{
+        margin: 0px;
+        padding: 0px;
+    }
+    body{
+        border:2px solid black;
+    }
+    .navbar{
+        position: fixed;
+        text-decoration:none;
+    }
+    .navbar li .logo{
+        display: none;
+    }
+    .navbar li{
+        padding-right: .9rem;
+        background-color:rgb(7, 44, 7);
+        display: flex;
+        height:5%;
+        color:white;
+    }
+    .navbar li .home{
+    
+        padding-left: 0rem;
+    }
+    .navbar li .home1{
+        padding: 7px;
+        transition:0.3s ease-in-out ;
+    }
+    .navbar li .home1:hover{
+        color:rgb(145, 145, 244);
+    }
+    .navbar li .search{
+       display: none;
+    }
+    
+
+
+    .hero{
+        padding-left: 10px;
+        display: flex;
+    padding-top: 90px;
+    padding-bottom: 90px;
+     background-color: #9dab9585;
+    }
+    .hero li img{
+        display: none;
+    }
+    .hero li a{
+        border-radius: 30px;
+        background-color: aquamarine;
+        padding: 15px 30px 15px;
+        color: #000;
+        margin-left: 70px;
+        border:2px solid transparent;
+        transition:0.2s ease-in-out ;
+    }
+    .hero li a:hover{
+        background-color: transparent;
+        border:2px solid #fff
+    }
+    .hero li h3{
+       margin-left: 80px;
+        font-size: 20px;
+        color: aquamarine;
+    }
+    .hero li h1{
+        font-size: 40px; 
+    }
+    .hero li h1 b{
+       margin-left: 30px;
+    }
+    .hero li h1 span{
+        margin-left:3rem;
+    }
+    .hero li p{
+        font-size: 0.8rem;
+        margin-bottom: 30px;
+    }
+
+
+
+  
+    .book-categories{
+        margin: 90px 0px 90px;
+    }
+    .book-categories h2{
+        font-size: 29px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .book-categories p{
+        font-size: 0.76rem;
+       
+        padding-bottom: 50px;
+    }
+    .book-categories li{
+        padding: 20PX;
+          display: flex;
+          flex-direction: column;
+    }
+    .book-categories li ul{
+        margin: 0px;
+    }
+    .book-categories li ul img{
+        
+       padding-left: 4.2rem;
+        width:12rem;
+    }
+    .book-categories li ul h3{
+        font-size: .1rem;
+    }
+    .book-categories li ul ol{
+        display: flex;
+        flex-direction: column;
+        font-size: .7rem; 
+    }
+    .book-categories li  .a{
+
+        padding-left: .5rem;
+    }
+    .book-categories li  .b{
+        display: flex;
+        justify-content: left;
+    }
+    .book-categories li  .c{
+        padding-left: 4rem;
+    
+    }
+
+
+
+
+    .about-us{
+        margin: 0px;
+        padding: 50px 100px 50px;
+        background-color: rgb(240, 249, 246);
+        display: flex;
+        flex-direction: column;
+    }
+    .about-us  img{
+        margin: 0px;
+        padding: 20px;
+             width:270px;
+             height:200px;
+    }
+    .about-us ul h1{
+        margin-left: 2rem;
+    }
+    .about-us ul p{
+       margin-left: 5px;
+        font-size: .95rem;
+        margin-bottom: 30px;
+    }
+    .about-us ul a{
+        border-radius: 30px;
+        background-color: aquamarine;
+        padding: 15px 30px 15px;
+        margin-left: 75px;
+        color: #000;
+        border:2px solid transparent;
+        transition:0.2s ease-in-out ;
+    }
+    .about-us ul a:hover{
+        background-color: transparent ;
+        border:2px solid #000;
+    }
+
+
+    .blog{
+        padding:50px 0px 50px;
+    }
+    .blog h1{
+        display: flex;
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+    .blog li{
+        display: flex;
+        flex-direction: column;
+    }
+    .blog li ul{
+        padding: 20px;
+        margin-bottom: 140px;
+        height: 200px;
+        width:270px;
+    }
+    .blog li .date{
+        margin-top: 196px;
+        border-radius: 25px;
+        padding: 15px 30px 15px;
+        width:100px;
+        color: #fff;
+        background-color: rgb(12, 65, 35);
+    }
+    .blog li .date1{
+        margin-top: 196px;
+        border-radius: 25px;
+        padding: 15px 30px 15px;
+        width:100px;
+        color: #fff;
+        background-color: rgb(12, 65, 35);
+    }
+    .blog li h2{
+        margin-top: 10px;
+        margin-left: 2px;
+        font-size: 1.2rem;
+    }
+    .blog li p{
+        margin-left: 2px;
+        font-size: .7rem;
+    }
+    .blog li a{
+        margin-left: 2px;
+    }
+
+
+
+    .contact{
+        background-color: rgb(245, 248, 251);
+        padding:50px 20px 50px;
+    }
+    .contact h1{
+     margin-top:50px;
+    }
+    .contact form{
+        width:270px;
+        display: flex;
+        flex-direction: column;
+    }
+    .contact form input{
+        padding:3px;
+        border:1px solid black;
+        margin: 5px;
+        height:25px;
+    }
+    .contact form textarea{
+        padding:3px;
+        border:1px solid black;
+        margin: 5px;
+        height:50px;
+    }
+    .contact form button{
+        border:1px solid black;
+        margin: 5px;
+        height:35px;
+        border-radius:10px;
+        background-color: rgb(59, 67, 59);
+        color: #fff;
+    }
+}
+
+
+
+@media (max-width:460px){
+    .hero li img{
+        display: none;
+    }
+    .about-us{
+        margin: 0px;
+        padding: 50px 0px 50px;
+        background-color: rgb(240, 249, 246);
+        display: flex;
+        flex-direction: column;
+    }
+}
+@media (max-width:640px){
+    .about-us{
+        padding: 50px 0px 50px 0px;
+        background-color: rgb(240, 249, 246);
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+
+
+@media (max-width:750px ){
+    *{
+        margin: 0px;
+        padding: 0px;
+    }
+    body{
+        border:2px solid black;
+    }
+    .navbar{
+        position: fixed;
+        text-decoration:none;
+    }
+    .navbar li .logo{
+        display: none;
+    }
+    .navbar li{
+        width: 100%;
+        padding-right: 1rem;
+        background-color:rgb(7, 44, 7);
+        display: flex;
+        height:5%;
+        color:white;
+    }
+    .navbar li .home{
+    
+        padding-left: 0rem;
+    }
+    .navbar li .home1{
+        padding: 7px;
+        transition:0.3s ease-in-out ;
+    }
+    .navbar li .home1:hover{
+        color:rgb(145, 145, 244);
+    }
+    .navbar li .search{
+        margin-top: .2rem;
+        margin-bottom: .2rem;
+        padding: .2rem;
+        margin-left: 7px;
+        margin-right: 3px;
+        width:30%;
+       height:28px;
+       border-radius: 50px;
+       border:1px solid #fff;
+    }
+    
+    
+    
+
+
+    .hero{
+        padding-left: 0px;
+        display: flex;
+    padding-top: 90px;
+    padding-bottom: 90px;
+     background-color: #9dab9585;
+    }
+    .hero li img{
+        margin-top: 5px;
+        margin-left: 25px;
+        width: 160px;
+    }
+    .hero li a{
+        border-radius: 30px;
+        background-color: aquamarine;
+        padding: 15px 30px 15px;
+        color: #000;
+        margin-left: 50px;
+        border:2px solid transparent;
+        transition:0.2s ease-in-out ;
+    }
+    .hero li a:hover{
+        background-color: transparent;
+        border:2px solid #fff
+    }
+    .hero li h3{
+       margin-left: 60px;
+        font-size: 15px;
+        color: aquamarine;
+    }
+    .hero li h1{
+        font-size: 30px; 
+    }
+    .hero li h1 b{
+       margin-left: 2rem;
+    }
+    .hero li h1 span{
+        margin-left:3rem;
+    }
+    .hero li p{
+        font-size: 0.8rem;
+        margin-bottom: 30px;
+    }
+
+
+
+  
+    .book-categories{
+        background-color: aqua;
+        margin: 90px 0px 90px;
+    }
+    .book-categories h2{
+        font-size: 29px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .book-categories p{
+        font-size: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-bottom: 50px;
+    }
+    .book-categories li{
+        padding: 0px 25% 0px 25%;
+          display: flex;
+          flex-direction: column;
+    }
+    .book-categories li ul{
+        padding: 10px;
+     
+    }
+    .book-categories li ul img{
+        display: flex;
+        justify-content: center;
+       padding-left: 2.2rem;
+        width:13rem;
+    }
+    .book-categories li ul h3{
+        font-size: 1.1rem;
+    }
+    .book-categories li ul ol{
+        display: flex;
+        flex-direction: column;
+        font-size: .7rem; 
+    }
+    .book-categories li  .a{
+
+        padding-left: .5rem;
+    }
+    .book-categories li  .b{
+        display: flex;
+        justify-content: left;
+    }
+    .book-categories li  .c{
+        padding-left: 4rem;
+    
+    }
+
+
+
+    .about-us{
+        margin: 0px;
+        padding: 50px 0px 50px;
+        background-color: rgb(240, 249, 246);
+        display: flex;
+    }
+    .about-us  img{
+        margin: 0px;
+        padding: 20px;
+             width:270px;
+             height:200px;
+    }
+    .about-us ul h1{
+        margin-left: 2rem;
+    }
+    .about-us ul p{
+       margin-left: 5px;
+        font-size: .95rem;
+        margin-bottom: 30px;
+    }
+    .about-us ul a{
+        border-radius: 30px;
+        background-color: aquamarine;
+        padding: 15px 30px 15px;
+        margin-left: 75px;
+        color: #000;
+        border:2px solid transparent;
+        transition:0.2s ease-in-out ;
+    }
+    .about-us ul a:hover{
+        background-color: transparent ;
+        border:2px solid #000;
+    }
+
+
+
+
+    .blog{
+        padding:50px 0px 50px;
+    }
+    .blog h1{
+        display: flex;
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+    .blog li{
+        display: flex;
+        flex-direction: column;
+    }
+    .blog li ul{
+        padding: 20px;
+        margin-bottom: 140px;
+        height: 200px;
+        width:270px;
+    }
+    .blog li .date{
+        margin-top: 196px;
+        border-radius: 25px;
+        padding: 15px 30px 15px;
+        width:100px;
+        color: #fff;
+        background-color: rgb(12, 65, 35);
+    }
+    .blog li .date1{
+        margin-top: 196px;
+        border-radius: 25px;
+        padding: 15px 30px 15px;
+        width:100px;
+        color: #fff;
+        background-color: rgb(12, 65, 35);
+    }
+    .blog li h2{
+        margin-top: 10px;
+        margin-left: 2px;
+        font-size: 1.2rem;
+    }
+    .blog li p{
+        margin-left: 2px;
+        font-size: .7rem;
+    }
+    .blog li a{
+        margin-left: 2px;
+    }
+
+
+
+    .contact{
+        background-color: rgb(245, 248, 251);
+        padding:50px 20px 50px;
+    }
+    .contact h1{
+     margin-top:50px;
+    }
+    .contact form{
+        width:270px;
+        display: flex;
+        flex-direction: column;
+    }
+    .contact form input{
+        padding:3px;
+        border:1px solid black;
+        margin: 5px;
+        height:25px;
+    }
+    .contact form textarea{
+        padding:3px;
+        border:1px solid black;
+        margin: 5px;
+        height:50px;
+    }
+    .contact form button{
+        border:1px solid black;
+        margin: 5px;
+        height:35px;
+        border-radius:10px;
+        background-color: rgb(59, 67, 59);
+        color: #fff;
+    }
+}

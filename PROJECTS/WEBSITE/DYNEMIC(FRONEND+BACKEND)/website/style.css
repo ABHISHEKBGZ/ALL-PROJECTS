@@ -1,0 +1,80 @@
+body {
+            font-family:cursive, Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 230vh;
+            margin: 0;
+            background-color: #f4f4f9;
+        }
+        .container {
+            width: 300px;
+            height:840px;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+        h2 {
+            margin-bottom: 20px;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 19px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color:none;
+        }
+        .link {
+            margin-top: 12px;
+            background-color:;
+            border:2px;
+            border-radius:50px;
+            margin-left:55px;
+            width: 60%;
+            cursor: pointer;
+        }
+        .link:hover {
+            text-decoration: underline;
+        }
+        .password-container {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+        .password-container input {
+            flex: 1;
+        }
+        .toggle-password {
+            position: absolute;
+            left: 250px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            width:50px;
+            font-size: 12px;
+            color: #007BFF;
+        }
+        .wel{
+  margin-left:30%;
+}
+    
+    .hii{
+  margin-right:32%
+}
+        .hioi{
+  margin-right:55%
+}

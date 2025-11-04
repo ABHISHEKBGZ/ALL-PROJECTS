@@ -1,0 +1,32 @@
+*
+{
+    margin:0px;
+}
+.logo{
+    padding: 7px;
+    background-color: brown;
+    display: flex;
+    color: aliceblue;
+}
+.logo{
+    display: flex;
+    justify-content: center;
+}
+.logo img{
+    margin-right: 10px;
+    width:30px;
+}
+.container{
+    width: 50vw;
+    padding: 32px 0;
+   margin: auto;
+}
+.container h3{
+    WIDTH:250PX;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    padding:30px 180px 30px;
+    border-radius: 30px;
+    background-color: blue;
+    color:aliceblue
+}

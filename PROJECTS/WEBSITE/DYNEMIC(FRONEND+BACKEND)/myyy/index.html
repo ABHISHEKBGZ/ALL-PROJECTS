@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube-like App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My Video Platform</h1>
+            <button id="homeButton">Home</button>
+        </header>
+        <div class="video-player">
+            <video id="videoPlayer" controls>
+                <source id="videoSource" src="" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="controls">
+                <button id="playPauseButton">Play</button>
+                <button id="backButton">Back</button>
+                <input type="file" id="uploadInput" accept="video/mp4" />
+                <select id="qualitySelect">
+                    <option value="720">720p</option>
+                    <option value="480">480p</option>
+                    <option value="360">360p</option>
+                    <option value="144">144p</option>
+                </select>
+            </div>
+        </div>
+        <div class="video-list" id="videoList">
+            <h2>Available Videos</h2>
+            <div class="video-item" data-video-url="videos/video1.mp4">
+                <img src="thumbnails/video1.jpg" alt="Video 1">
+                <p>Video Title 1</p>
+            </div>
+            <div class="video-item" data-video-url="videos/video2.mp4">
+                <img src="thumbnails/video2.jpg" alt="Video 2">
+                <p>Video Title 2</p>
+            </div>
+            <div class="video-item" data-video-url="videos/video3.mp4">
+                <img src="thumbnails/video3.jpg" alt="Video 3">
+                <p>Video Title 3</p>
+            </div>
+            <!-- Add more video items as needed -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
